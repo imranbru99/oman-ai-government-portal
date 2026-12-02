@@ -1,0 +1,516 @@
+{
+  "name": "Oman",
+  "slug": "oman",
+  "iso2": "OM",
+  "accent": "#DB161B",
+  "capital": "Muscat",
+  "officialName": "Sultanate of Oman",
+  "tagline": "Muscat desks for the Council of Ministers under Sultan Haitham",
+  "population": "About 5 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Arabic",
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Follows Royal Decree 17/2026 and Sultan Haitham as Sultan and Prime Minister",
+    "Uses the decree's ministry names, including Housing and Urban Planning and Social Development",
+    "Routes by governorate and wilayat, from Muscat and Salalah to Sohar and Nizwa"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "interior",
+    "transport-cit",
+    "social-development"
+  ],
+  "nationalFocus": "Wilayat counters under the Council of Ministers reconstituted by Royal Decree 17/2026.",
+  "geo": {
+    "levels": [
+      "Governorate",
+      "Wilayat",
+      "Village"
+    ],
+    "regions": [
+      {
+        "name": "Muscat",
+        "districts": [
+          {
+            "name": "Muscat",
+            "areas": [
+              "Mutrah",
+              "Ruwi"
+            ]
+          },
+          {
+            "name": "Seeb",
+            "areas": [
+              "Al Khoud",
+              "Mawaleh"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dhofar",
+        "districts": [
+          {
+            "name": "Salalah",
+            "areas": [
+              "Al Haffa",
+              "Dahariz"
+            ]
+          },
+          {
+            "name": "Mirbat",
+            "areas": [
+              "Mirbat",
+              "Sadah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Al Batinah North",
+        "districts": [
+          {
+            "name": "Sohar",
+            "areas": [
+              "Sohar",
+              "Falaj"
+            ]
+          },
+          {
+            "name": "Shinas",
+            "areas": [
+              "Shinas",
+              "Liwa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ad Dakhiliyah",
+        "districts": [
+          {
+            "name": "Nizwa",
+            "areas": [
+              "Nizwa",
+              "Birkat Al Mouz"
+            ]
+          },
+          {
+            "name": "Bahla",
+            "areas": [
+              "Bahla",
+              "Al Hamra"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Hereditary sultanate. The Sultan is head of state and prime minister and issues royal decrees that form the Council of Ministers.",
+  "executive": "Sultan Haitham bin Tariq is Sultan and Prime Minister. Royal Decree 17/2026 of 12 January 2026 reconstituted the Council of Ministers. Checked 2 December 2026.",
+  "repoDescription": "Oman citizen desk for Sultan Haitham's Council of Ministers under Royal Decree 17/2026, including the Ministry of Health, the Ministry of Education, and the Ministry of Interior.",
+  "sources": [
+    "https://www.moh.gov.om/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Oman"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs government hospitals and health centres and the health-card file used at those sites.",
+      "services": [
+        {
+          "name": "Health-card request",
+          "description": "Ask a health centre in your wilayat for a government health card."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the health centre for a referral into a regional hospital."
+        },
+        {
+          "name": "Immunisation entry",
+          "description": "Ask the centre to record a missing immunisation on the card."
+        }
+      ],
+      "commonIssues": [
+        "Card still registered in another wilayat",
+        "Referral has no centre stamp",
+        "Dose given in another governorate is missing"
+      ],
+      "documentTips": [
+        "Bring the civil identity card.",
+        "The hospital looks for the stamp and the date."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a government health card",
+          "steps": [
+            {
+              "title": "Name the wilayat",
+              "body": "Seeb and Mutrah are different centres."
+            },
+            {
+              "title": "Keep the stamped referral",
+              "body": "An unsigned note is not an appointment."
+            },
+            {
+              "title": "Bring the card and the identity",
+              "body": "A verbal list is not written on without identity."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs government schools and the education directorates in the governorates.",
+      "services": [
+        {
+          "name": "Government-school place",
+          "description": "Apply for a place in a government school through the wilayat education office."
+        },
+        {
+          "name": "School-certificate copy",
+          "description": "Request a school certificate for work or further study."
+        },
+        {
+          "name": "Student-transfer",
+          "description": "Move a pupil when the family changes wilayat."
+        }
+      ],
+      "commonIssues": [
+        "School says the village is outside its map",
+        "Certificate name differs from the civil card",
+        "Transfer refused because the old school has not released the file"
+      ],
+      "documentTips": [
+        "The civil identity card and the child's birth record are required.",
+        "Ask the directorate to follow the civil card."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a government-school place",
+          "steps": [
+            {
+              "title": "Start at the wilayat office",
+              "body": "A school cannot confirm a place the directorate has not opened."
+            },
+            {
+              "title": "Match the civil card",
+              "body": "Two spellings cause the file to be returned."
+            },
+            {
+              "title": "Get the release stamp",
+              "body": "The new wilayat will not open a file without it."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance handles the state budget and the tax authority papers businesses are asked to hold.",
+      "services": [
+        {
+          "name": "Tax-registration update",
+          "description": "Update a tax registration when a business changes wilayat."
+        },
+        {
+          "name": "Tax-clearance request",
+          "description": "Request the clearance a government contract office asks for."
+        },
+        {
+          "name": "Receipt copy",
+          "description": "Ask for a copy of a finance receipt already paid."
+        }
+      ],
+      "commonIssues": [
+        "Registration still shows the old wilayat",
+        "Clearance older than the contract window",
+        "Copy requested without the month"
+      ],
+      "documentTips": [
+        "Bring the commercial registration and the civil card.",
+        "Quote the tax number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Update a tax registration",
+          "steps": [
+            {
+              "title": "Change the wilayat",
+              "body": "Invoices that use the old address are queried."
+            },
+            {
+              "title": "Quote the tax number",
+              "body": "A shop signboard name is not unique."
+            },
+            {
+              "title": "Give the month",
+              "body": "The office will not search a whole year on a first name."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The Ministry of Interior supervises governorates and wilayats and the civil and residency papers that start there.",
+      "services": [
+        {
+          "name": "Civil-card status",
+          "description": "Ask about a civil-card application lodged in a wilayat."
+        },
+        {
+          "name": "Residency-card enquiry",
+          "description": "Ask about a residency card for a foreign resident."
+        },
+        {
+          "name": "Wilayat certificate",
+          "description": "Request a certificate the wali's office issues for a local purpose."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the previous card or the loss report",
+        "File number not recognised",
+        "Certificate rejected as too old"
+      ],
+      "documentTips": [
+        "Bring whichever of those the wilayat asked for.",
+        "Quote the file number and the passport number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a civil-card application",
+          "steps": [
+            {
+              "title": "Start in the wilayat of residence",
+              "body": "Muscat will not finish a Dhofar residence file by phone."
+            },
+            {
+              "title": "Use both numbers",
+              "body": "A name search is not reliable."
+            },
+            {
+              "title": "Use the wali of the village",
+              "body": "A certificate from a relative's wilayat is not accepted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport-cit",
+      "name": "Ministry of Transport, Communications and Information Technology",
+      "icon": "Bus",
+      "description": "The ministry named in Decree 17/2026 for transport, communications and information technology.",
+      "services": [
+        {
+          "name": "Driving-licence renewal",
+          "description": "Renew an Omani driving licence through the transport administration."
+        },
+        {
+          "name": "Vehicle-registration transfer",
+          "description": "Transfer a vehicle to a new owner."
+        },
+        {
+          "name": "Telecom-fault report",
+          "description": "Report a licensed telecommunications fault in a wilayat."
+        }
+      ],
+      "commonIssues": [
+        "Renewal refused because the civil card is expired",
+        "Still recorded to the seller",
+        "Report has no wilayat"
+      ],
+      "documentTips": [
+        "Renew the civil card first if the counter requires it.",
+        "Both parties need their civil or residency cards."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew an Omani driving licence",
+          "steps": [
+            {
+              "title": "Check the civil card",
+              "body": "The licence follows that identity."
+            },
+            {
+              "title": "Use both cards",
+              "body": "A payment alone does not transfer the name."
+            },
+            {
+              "title": "Name the wilayat",
+              "body": "A governorate name is too broad."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social-development",
+      "name": "Ministry of Social Development",
+      "icon": "HandHeart",
+      "description": "The Ministry of Social Development handles social-security assistance, disability services and family programmes.",
+      "services": [
+        {
+          "name": "Social-security application",
+          "description": "Apply for social-security assistance through the wilayat social-development office."
+        },
+        {
+          "name": "Disability-service assessment",
+          "description": "Ask for an assessment so a disability-related file can be opened."
+        },
+        {
+          "name": "Family-counselling enquiry",
+          "description": "Ask the ministry for a family-counselling appointment in the governorate."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the family civil cards",
+        "Assessment sent without a medical note",
+        "Appointment offered in the wrong governorate"
+      ],
+      "documentTips": [
+        "Every person in the household needs a card or a birth record.",
+        "The note must come from a government health centre or hospital."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for social-security assistance",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The office will not guess who lives in the house."
+            },
+            {
+              "title": "Bring the medical note",
+              "body": "A private letter may not be enough if the office asks for a government one."
+            },
+            {
+              "title": "Name the governorate",
+              "body": "Muscat and Dhofar do not share one diary."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-water",
+      "name": "Ministry of Agricultural, Fisheries Wealth and Water Resources",
+      "icon": "Fish",
+      "description": "The ministry for agriculture, fisheries and water resources named in the 2026 Council of Ministers.",
+      "services": [
+        {
+          "name": "Farmer-card request",
+          "description": "Ask the agricultural directorate for a farmer card in your wilayat."
+        },
+        {
+          "name": "Fishing-licence renewal",
+          "description": "Renew a small-boat fishing licence."
+        },
+        {
+          "name": "Water-connection status",
+          "description": "Check a rural water-connection request already filed."
+        }
+      ],
+      "commonIssues": [
+        "Plot described only as near the wadi",
+        "Licence still in a retired owner's name",
+        "Request missing the village"
+      ],
+      "documentTips": [
+        "Name the wilayat and the village.",
+        "Bring the civil card and the boat details."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a farmer card",
+          "steps": [
+            {
+              "title": "Name the village",
+              "body": "The directorate files by wilayat."
+            },
+            {
+              "title": "Name the boat",
+              "body": "A coast name is not a licence."
+            },
+            {
+              "title": "Quote the number",
+              "body": "A governorate name will not find one connection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "housing",
+      "name": "Ministry of Housing and Urban Planning",
+      "icon": "Home",
+      "description": "The Ministry of Housing and Urban Planning handles land plots, housing assistance and urban-planning papers.",
+      "services": [
+        {
+          "name": "Land-plot status",
+          "description": "Ask about a residential land plot already allocated or applied for."
+        },
+        {
+          "name": "Housing-assistance application",
+          "description": "Apply for a housing-assistance scheme the ministry is running."
+        },
+        {
+          "name": "Planning permit",
+          "description": "Lodge a planning request for a house in a wilayat."
+        }
+      ],
+      "commonIssues": [
+        "File still in a previous owner's name",
+        "Application missing the family civil cards",
+        "Permit returned because the plot number is wrong"
+      ],
+      "documentTips": [
+        "Bring the civil card and any allocation letter.",
+        "The household list must match the civil records."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a residential land plot",
+          "steps": [
+            {
+              "title": "Quote the plot number",
+              "body": "A village nickname is not the plot."
+            },
+            {
+              "title": "List the family",
+              "body": "A scheme seat is not held by a verbal promise."
+            },
+            {
+              "title": "Use the plot number",
+              "body": "The municipality and the ministry must see the same number."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
